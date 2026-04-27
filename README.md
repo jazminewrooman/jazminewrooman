@@ -14,8 +14,8 @@ Full-stack engineer focused on building real-world systems, debugging complex fl
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/jazminewrooman/roomid-web">
-        <img align="center" src="https://jazminewrooman-github-readme-stats.netlify.app/api/pin?username=jazminewrooman&repo=roomid-web&theme=buefy" />
+      <a href="https://github.com/jazminewrooman/roomfi-web">
+        <img align="center" src="https://jazminewrooman-github-readme-stats.netlify.app/api/pin?username=jazminewrooman&repo=roomfi-web&theme=buefy" />
       </a>
     </td>
   </tr>
@@ -27,7 +27,7 @@ Full-stack engineer focused on building real-world systems, debugging complex fl
     </td>
     <td align="center">
       <a href="https://roomidapp.netlify.app">
-        <img src="./images/roomid.png" width="300" />
+        <img src="./images/roomfi.png" width="300" />
       </a>
     </td>
   </tr>
