@@ -15,7 +15,7 @@ Full-stack engineer focused on building real-world systems, debugging complex fl
     </td>
     <td align="center">
       <a href="https://github.com/jazminewrooman/roomfi-web">
-        <img height=140 align="center" src="https://jazminewrooman-github-readme-stats.netlify.app/api/pin?username=jazminewrooman&repo=roomfi-web&theme=buefy" />
+        <img height=140 align="center" src="https://jazminewrooman-github-readme-stats.netlify.app/api/pin?username=jazminewrooman&repo=roomfi-web&theme=buefy&v=2" />
       </a>
     </td>
   </tr>
