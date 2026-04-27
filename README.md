@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Jazmine 👋
 
-<!--
-**jazminewrooman/jazminewrooman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer focused on building real-world systems, debugging complex flows, and ensuring product reliability.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Top Repositories
+
+
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=buefy" />
+</a>
+<a href="https://github.com/anuraghazra/anuraghazra.github.io">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=anuraghazra.github.io&theme=buefy" />
+</a>
+
+## 🛠 Tech
+
+TypeScript · C# · React · Next.js · Vue.js · Cypress · Xamarin/MAUI · Ionic · Azure DevOps
+
+---
+
+## 🌐 Connect
+
+- GitHub: https://github.com/jazminewrooman
+- LinkedIn: https://www.linkedin.com/in/jazminew76
+- x: @jazminew76
